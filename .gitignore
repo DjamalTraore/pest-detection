@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+pestenv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+results/
+*.pth
+# OS
+.DS_Store
+Thumbs.db
